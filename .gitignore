@@ -1,0 +1,13 @@
+# Ignore large data files
+Q1/train/
+Q1/test/
+Q1/saved_cnn_model.h5
+Q2/mnist_train.csv
+Q2/mnist_test.csv
+Q2/saved_mnist_model.h5
+
+# Ignore images
+*.png
+
+# Python cache
+__pycache__/
